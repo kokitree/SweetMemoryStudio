@@ -50,7 +50,6 @@ const ogUrl = ogPath ? new URL(ogPath, Astro.site).href : undefined;
   <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />
 ))}
 
-Keep crossorigin on the tag. Without it the browser downloads each font twice, because font requests are always CORS requests.
     <slot name="head" />
 
     <!-- Runs before first paint so theme and reading preferences never flash. -->

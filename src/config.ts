@@ -4,8 +4,8 @@
  */
 export const SITE = {
   title: "Inkline",
-  description: "A quiet place for writing, built with Astro.",
-  url: "https://inkline.example.com", // your deployed URL (used for RSS, sitemap, canonical links)
+  description: "Your guide to digital photography and camera knowledge",
+  url: "https://sweetmemorystudio.com", // your deployed URL (used for RSS, sitemap, canonical links)
   author: "Your Name",
   lang: "en",
 
@@ -24,7 +24,7 @@ export const SITE = {
     ogImages: true, // generate a social preview image for every post at build time
   },
 
-  postsOnHome: 6,
+  postsOnHome: 8,
   // Links shown in the footer. Leave empty to hide.
   social: [
     { label: "RSS", href: "/rss.xml" },
