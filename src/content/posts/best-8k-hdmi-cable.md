@@ -111,7 +111,7 @@ Cons\
 ### Ivanky 8k HDMI Cable
 
 \
-![](../../assets/uploads/2020/10/61k3fUAu6WL._AC_SX425_.jpg)\
+![](../../assets/uploads/2020/10/61k3fUAu6WL._AC_SX425_-1.jpg)\
 
 [Buy it on Amazon.com](https://www.amazon.com/dp/B083SHDYQX/?tag=swtmm-20)
 
