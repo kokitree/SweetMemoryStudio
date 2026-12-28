@@ -1,8 +1,8 @@
 ---
 import { render } from "astro:content";
-import Base from "../../layouts/Base.astro";
-import { SITE } from "../../config";
-import { getPosts, formatDate, readingTime, slugify } from "../../utils/posts";
+import Base from "../layouts/Base.astro";
+import { SITE } from "../config";
+import { getPosts, formatDate, readingTime, slugify } from "../utils/posts";
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -67,9 +67,8 @@ const jsonLd = {
     {updatedDate && <p class="updated">Updated {formatDate(updatedDate, SITE.lang)}</p>}
 
     <nav class="pager" aria-label="More posts" data-pagefind-ignore>
-      {older && <a class="prev" href={`/posts/${older.id}/`}><small>Older</small><span>{older.data.title}</span></a>}
-      {newer && <a class="next" href={`/posts/${newer.id}/`}><small>Newer</small><span>{newer.data.title}</span></a>}
-    </nav>
+{older && <a class="prev" href={`/${older.id}/`}><small>Older</small><span>{older.data.title}</span></a>}
+{newer && <a class="next" href={`/${newer.id}/`}><small>Newer</small><span>{newer.data.title}</span></a>}    </nav>
   </article>
 </Base>
 

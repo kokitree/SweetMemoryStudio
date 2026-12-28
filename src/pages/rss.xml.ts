@@ -13,7 +13,7 @@ export async function GET(context: APIContext) {
       title: p.data.title,
       description: p.data.description,
       pubDate: p.data.pubDate,
-      link: `/posts/${p.id}/`,
+      link: `/${p.id}/`,
     })),
   });
 }
