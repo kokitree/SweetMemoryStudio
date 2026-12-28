@@ -1,1 +1,0 @@
-src/content/posts/best-8k-hdmi-cable.md: ../../assets/uploads/2020/10/61k3fUAu6WL._AC_SX425_.jpg -> src/assets/uploads/2020/10/61k3fUAu6WL._AC_SX425_-1.jpg

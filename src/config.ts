@@ -3,16 +3,15 @@
  * Only `title` and `url` matter to get started; everything else has a default.
  */
 export const SITE = {
-  title: "Inkline",
+  title: "SweetMemoryStudio",
   description: "Your guide to digital photography and camera knowledge",
   url: "https://sweetmemorystudio.com", // your deployed URL (used for RSS, sitemap, canonical links)
-  author: "Your Name",
+  author: "Editor",
   lang: "en",
 
   // Header navigation. Remove or add links freely.
   nav: [
-    { label: "Posts", href: "/posts" },
-    { label: "Tags", href: "/tags" },
+    { label: "Reviews", href: "/posts" },
     { label: "About", href: "/about" },
   ],
 
