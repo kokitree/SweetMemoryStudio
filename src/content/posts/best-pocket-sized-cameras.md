@@ -1,6 +1,6 @@
 ---
 title: "Best Pocket-sized Cameras"
-description: "If you're seeking the best pocket-sized cameras available in 2025, here are five top-rated models that combine portability with exceptional performance:"
+description: "If you're seeking the best pocket-sized cameras available, here are five top-rated models that combine portability with exceptional performance:"
 pubDate: "2025-05-14T09:50:34"
 updatedDate: "2025-05-14T10:11:18"
 heroImage: "../../assets/uploads/2025/01/61edG2DBbSL._AC_SL1080_.jpg"
@@ -9,7 +9,7 @@ tags: []
 draft: false
 ---
 
-If you're seeking the best pocket-sized cameras available in 2025, here are five top-rated models that combine portability with exceptional performance:\
+If you're seeking the best pocket-sized cameras available, here are five top-rated models that combine portability with exceptional performance:\
 
 \
 \
