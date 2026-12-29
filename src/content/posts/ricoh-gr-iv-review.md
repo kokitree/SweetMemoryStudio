@@ -17,6 +17,10 @@ The best camera for learning photography is the one you actually carry. The seco
 
 [Buy it on Amazon.com](https://www.amazon.com/dp/B0FBK7KDFP/?tag=swtmm-20)
 
+"Best for beginners" doesn't mean cheapest or most automatic. It means a camera that makes you want to practise and gives you good results while you learn.
+
+The GR IV does that. It's small enough to carry daily, simple enough to start with on day one and deep enough to keep rewarding you years later. Its single lens builds your eye, and snap focus builds your timing.
+
 ## Small enough to take everywhere
 
 The GR IV measures about 109 × 61 × 34 mm and weighs 262g. It slips into a jacket pocket or a small sling, and you can hold it comfortably for a whole afternoon. 
@@ -55,11 +59,19 @@ There's no built-in viewfinder, so you compose on the rear screen, which can be 
 
 If those limits bother you, look elsewhere. A used GR III offers much of the same experience for less. The Fujifilm X100VI gives you a viewfinder in a larger, pricier body, and the X-M5 lets you change lenses.
 
-## The verdict
+## 5 Must-Have accessories for the Ricoh GR IV
 
-"Best for beginners" doesn't mean cheapest or most automatic. It means a camera that makes you want to practise and gives you good results while you learn.
+1. Spare battery (DB-120). This is the one to buy first, because a charge gives only approximately 250 shots. Older GR batteries cannot be used. It's $56.95 at B&H. RICOH GR IV Accessories Doc 260113 +2
 
-The GR IV does that. It's small enough to carry daily, simple enough to start with on day one and deep enough to keep rewarding you years later. Its single lens builds your eye, and snap focus builds your timing.
+2. Wrist or finger strap (such as the GS-4). A strap guards against drops and keeps the camera ready in your hand. It's cheap insurance for street shooting.
+
+3. Lens adapter (GA-3) with a protective filter. The adapter allows you to use 49mm filters, which helps shield the lens from dust and rain spray. It adds some bulk, and it's $46.95 at B&H, filter not included.
+
+4. Soft case (GC-12). A slim leather case protects the camera in a bag full of keys and coins. It won't make the camera weatherproof, but it will reduce scratches.
+
+5. GF-2 flash. This super-compact flash is useful for night streets, backlit faces and a punchy snapshot look. It's $116.95 at B&H.
+
+Verdict: On a budget, start with the battery and strap. Add the adapter or case for protection, and buy the flash once you know you enjoy shooting after dark. The GR IV takes microSD cards, so pick one up too if the internal storage isn't enough.
 
 You might want to read: 
 
