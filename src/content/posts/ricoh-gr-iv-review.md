@@ -61,3 +61,6 @@ If those limits bother you, look elsewhere. A used GR III offers much of the sam
 
 The GR IV does that. It's small enough to carry daily, simple enough to start with on day one and deep enough to keep rewarding you years later. Its single lens builds your eye, and snap focus builds your timing.
 
+You might want to read: 
+
+> [Ricoh GR IV in-depth review: little improvements add up](https://www.dpreview.com/reviews/ricoh-gr-iv-in-depth-review/)
